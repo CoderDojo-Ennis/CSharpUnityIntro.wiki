@@ -40,7 +40,7 @@ In the variable declaration, appending a Question Mark ? character after the typ
 ```C#
 int? myFirstInt = 1;    // Value is 1
 int? myOtherInt = null; // Value is null (not 0)
-int myBadInt = null? // Error - not nullable
+int myBadInt = null;   // Error - not nullable
 ```
 
 ### Enum (value type)
