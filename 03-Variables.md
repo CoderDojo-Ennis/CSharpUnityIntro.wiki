@@ -37,8 +37,11 @@
 ### Nullable (value type)
 Any type can be made nullable. The nullable variable itself will be a value type (since it is a struct) even if the value it contains may be a reference type.
 In the variable declaration, appending a Question Mark ? character after the type converts the type to a nullable type.
-    int? myInt = 1;
-    int? myOtherInt = null;
+```C#
+int? myFirstInt = 1;    // Value is 1
+int? myOtherInt = null; // Value is null (not 0)
+int myBadInt = null? // Error - not nullable
+```
 
 ### Enum (value type)
 This is a custom type you can create to store a list of values. As far as the computer is concerned, these are just int numbers. The named values are to make the code easy to read and understand.
