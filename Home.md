@@ -15,5 +15,5 @@ This is going to be a very interactive. You will be expected to join in group co
 # Requirements
 * Laptop. We do have some laptops that can be borrowed for group work, but it would be best to have your own.
 * [Visual Studio IDE](https://visualstudio.microsoft.com/vs/) (free Community edition is fine)
-* [Unity 2018.3+](https://unity3d.com/unity/beta-download)
-* [GIT Client](https://git-fork.com/)
+* [Unity 2018.3+](https://unity3d.com/unity/beta-download) (free Personal edition is fine)
+* [GIT Client](https://git-fork.com/) (also free)
