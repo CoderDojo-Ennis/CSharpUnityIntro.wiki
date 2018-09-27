@@ -1,7 +1,7 @@
 # Introduction
 In this series we will be learning some low level computer science in general, the C# (C Sharp) programming language specifically, and how this applies to creating games and apps using the Unity engine.
 
-This is going to be a very interactive. You will be expected to join in group conversations and paired programming on occasions.
+This is going to be a very interactive. You will be expected to join in group conversations and paired programming on occasions.  We'll be making new versions of a series of [classic video games](https://www.youtube.com/watch?v=Th-Z6QQ5AOQ) together which can then be customized and expanded on.
 
 # What You'll Learn
 * What are **Object Oriented** and **Functional** programming
