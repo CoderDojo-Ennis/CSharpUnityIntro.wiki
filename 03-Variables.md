@@ -1,8 +1,19 @@
 ## Variables
 
-* All values are stored in ranges of 0-1 bit values
-* Variable naming: letters, numbers (not first), underscore
-* Scope
+## Bits: 0 or 1
+All values are stored as groups of 0-1 bit values
+
+## Variable naming
+Variable names can consist of: letters (any combination of uppercase/lowercase), numbers, underscore.
+Variable names are case sensitive.  `MyVariable` is different from `myVariable`
+The following are NOT allowed:
+* ~~Variable names starting with a number~~
+* ~~Spaces, punctuation, math symbols~~
+
+## Scope
+* Every variable needs a home. There are no global variables in C#.
+* Variables are only valid within the code block where they are declared and any of it's contained code blocks.
+* Variables are not valid above where they are declared within a code block.
 
 ## Value Types vs Reference Types
 
