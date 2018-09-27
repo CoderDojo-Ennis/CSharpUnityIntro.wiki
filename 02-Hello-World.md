@@ -3,13 +3,14 @@
 ## C# Program Structure
 
 ### Simplest C# Program
-    using System;
+```C#
+using System;
 
-    class Program
+class Program
+{
+    static void Main()
     {
-        static void Main()
-        {
-            Console.WriteLine("Hello world.");
-        }
+        Console.WriteLine("Hello world.");
     }
-
+}
+```
