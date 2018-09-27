@@ -24,7 +24,7 @@
 | | | double | 64 | ±2 x 10<sup>308</sup> | Much more accurate than float, but slower and twice as much memory. Rarely used in games.
 | Characters | | char | 8 | Any one Ascii character | A single letter or symbol |
 | Time | | DateTime | | Any time | Represents a date and time |
-| Unity Specific | * | Vector2 | | Same as float | Stores a two dimensional x,y position or offset |
+| Unity Specific | * | Vector2 | 2 * 32 | Same as float | Stores a two dimensional x,y position or offset |
 | | * | Vector3 | 3 * 32 | Same as float | Stores a three dimensional x,y,z position or offset as 3 floats |
 | | * | Quaternion | 3 * 32 | Same as float | Stores a three dimensional rotation |
 
