@@ -32,7 +32,7 @@
 
 | Category | Common | Type | Bits | Range | Description |
 | --- | :---: | ---- | :---: | --- | --- |
-| | * | string | (varies) | Ascii or Unicode characters | One or more symbols or words |
+| Characters | * | string | (varies) | Ascii or Unicode characters | One or more symbols or words |
 
 ### Nullable (value type)
 Any type can be made nullable. The nullable variable itself will be a value type (since it is a struct) even if the value it contains may be a reference type.
