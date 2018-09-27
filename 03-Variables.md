@@ -1,1 +1,36 @@
-Welcome to the CSharpUnityIntro wiki!
+## Variables
+
+* All values are stored in ranges of 0-1 bit values
+* Scope
+* Variable naming: letters, numbers (not first), underscore
+
+### Value Data Types
+
+| Category | Common | Type | Bits | Range | Description |
+| --- | :---: | ---- | :---: | --- | --- |
+| True/False | * | bool | 8 | true or false | Only one bit is used.
+| Whole Numbers | | byte | 8 | 0 - 255 | Unsigned 8 bit number|
+| | | sbyte | 8 | -128 - 127 | Signed 8 bit number |
+| | | short | 16 | -32,768 - 32,767 | Signed 16 bit number |
+| | | ushort | 16 | 0 - 65,535 | Unsigned 16 bit number |
+| | * | int | 32 | ±2,147,483,648 | Signed Whole numbers up to 2 billion.
+| | | uint | 32 | 0 - 4 billion | Unsigned whole numbers up to 4 billion.
+| | | long | 64 | ±9,223,372,036,854,775,807 | Crazy big whole numbers.
+| | | ulong | 64 | ±18,446,744,073,709,551,615 | Crazy big positive only whole numbers.
+| Fractional Numbers | | decimal | 128 | ±1x10<sup>-28</sup> - ±8x10<sup>28</sup> | Used for money or where there are a fixed number of decimal places. Very precise, up to 29 significant digits.
+| | * | float | 32 | ±3 x 10<sup>28</sup> | Not as accurate as double, but faster and half the memory. Often used in games.
+| | | double | 64 | ±2 x 10<sup>308</sup> | Much more accurate than float, but slower and twice as much memory. Rarely used in games.
+| Characters | | char | 8 | Any one Ascii character | A single letter or symbol |
+| Time | | DateTime | | Any time | Represents a date and time |
+| Unity Specific | * | Vector2 | | Same as float | Stores a two dimensional x,y position or offset |
+| | * | Vector3 | 3 * 32 | Same as float | Stores a three dimensional x,y,z position or offset as 3 floats |
+| | * | Quaternion | 3 * 32 | Same as float | Stores a three dimensional rotation |
+
+### Reference Data Types
+
+| Category | Common | Type | Bits | Range | Description |
+| --- | :---: | ---- | :---: | --- | --- |
+| | * | string | (varies) | Ascii or Unicode characters | One or more symbols or words |
+
+### Nullable (value type)
+### Enum (value type)
