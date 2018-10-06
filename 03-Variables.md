@@ -15,6 +15,9 @@ The following are NOT allowed:
 * Variables are only valid within the code block where they are declared and any of it's contained code blocks.
 * Variables are not valid above where they are declared within a code block.
 
+# Coming from Scratch
+[Document comparing scratch variables with C# variables](https://github.com/CoderDojo-Ennis/CSharpUnityIntro/blob/master/Docs/03.0_Variables_Scratch.docx)
+
 ## Value Types vs Reference Types
 
 ### Value Data Types
